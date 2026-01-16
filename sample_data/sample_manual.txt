@@ -1,0 +1,103 @@
+ELEVATOR MAINTENANCE MANUAL
+Model: ELV-2000 Series
+
+SECTION 1: SAFETY PROCEDURES
+
+1.1 Before Beginning Maintenance
+- Ensure elevator is in maintenance mode
+- Lock out/tag out power supply
+- Post warning signs at all entrances
+- Verify emergency lighting is functional
+- Have communication device available
+
+1.2 Personal Protective Equipment (PPE)
+- Hard hat (mandatory)
+- Safety glasses
+- Steel-toed boots
+- Work gloves
+- High-visibility vest
+
+SECTION 2: ROUTINE MAINTENANCE
+
+2.1 Daily Inspections
+- Visual inspection of car interior
+- Check door operation
+- Test emergency communication
+- Verify lighting functionality
+
+2.2 Monthly Maintenance
+- Lubricate guide rails
+- Inspect door operators
+- Check brake operation
+- Test overspeed governor
+- Examine cables for wear
+
+2.3 Quarterly Maintenance
+- Full system diagnostic
+- Load testing
+- Emergency brake testing
+- Electrical system inspection
+- Replace worn components
+
+SECTION 3: TROUBLESHOOTING
+
+3.1 Door Issues
+Problem: Door won't close
+- Check door sensors for obstruction
+- Inspect door operator belt tension
+- Verify sensor alignment
+- Clean sensor lenses
+
+3.2 Motor Issues
+Problem: Motor overheating
+- Check ventilation system
+- Inspect motor windings
+- Verify load capacity not exceeded
+- Allow 30-minute cooldown period
+
+3.3 Control System Issues
+Problem: Elevator not responding to calls
+- Check control panel power supply
+- Verify communication cables
+- Reset control system
+- Inspect floor selector switches
+
+SECTION 4: TECHNICAL SPECIFICATIONS
+
+Model: ELV-2000
+Capacity: 1000 kg (13 persons)
+Speed: 1.5 m/s
+Travel Height: Up to 50 meters
+Power Supply: 400V, 50Hz, 3-phase
+Motor Type: Gearless traction
+Emergency Power: Battery backup (30 min)
+
+SECTION 5: PARTS REPLACEMENT
+
+5.1 Recommended Service Intervals
+- Door operator belt: 24 months
+- Brake pads: 36 months
+- Guide shoes: 24 months
+- Sensors: As needed
+- Control cables: 60 months
+
+5.2 Approved Parts
+Use only manufacturer-approved replacement parts.
+Contact service center for parts ordering.
+
+SECTION 6: EMERGENCY PROCEDURES
+
+6.1 Passenger Entrapment
+1. Communicate with trapped passengers
+2. Call emergency services if needed
+3. Follow rescue procedures
+4. Do not attempt to force doors
+
+6.2 Fire Emergency
+- Elevator automatically returns to ground floor
+- Doors open and remain open
+- Elevator taken out of service
+- Only fire personnel operate elevator
+
+For technical support: +358-XX-XXX-XXXX
+Email: support@elevator-service.com
